@@ -12,7 +12,7 @@ Requires Python 3.8 or newer. No external dependencies, standard library only.
 python3 adventure.py
 ```
 
-Read the scene, type the number or keyword of your choice, and press Enter. Collect useful items (a lantern, a brass key) and watch your choices: some doors only open if you carry the right item, and the story has more than one ending. Type `quit` at any time to stop, and you can play again for a different ending.
+Read the scene, type the number of your choice, and press Enter. Collect useful items (a lantern, a brass key) and watch your choices: some doors only open if you carry the right item, and the story has more than one ending. Type `q` at any choice to quit, and you can play again for a different ending.
 
 ## Files
 
